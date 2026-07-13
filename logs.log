@@ -1,0 +1,6 @@
+(base) oljk@Olzhass-MacBook-Pro agibot_sdk % uv run python main.py 
+2026-07-13 16:40:29,685 [INFO] AgentApplication: Initializing Agent SDK connection...
+2026-07-13 16:40:29,697 [INFO] AgentApplication: Connection loop active. Monitoring events. Press Ctrl+C to disconnect cleanly.
+2026-07-13 16:40:30,587 [INFO] websocket: Websocket connected
+2026-07-13 16:40:30,588 [INFO] linksoul_agentsdk.client: agent_sdk connect to wss://open.agibot.com/api/V1/open-portal/app/wss/agent-sdk success
+2026-07-13 16:40:30,588 [INFO] AgentApplication: Connection authenticated successfully for App ID: app_5064219d5e734300831b114510568531

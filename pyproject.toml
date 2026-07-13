@@ -1,0 +1,13 @@
+[project]
+name = "agibot-sdk"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "linksoul-agentsdk",
+]
+
+[tool.uv.sources]
+linksoul-agentsdk = { path = "linksoul_agentsdk-1.4.0a0-py3-none-any.whl" }
